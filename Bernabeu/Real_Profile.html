@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid C.F. - Club Profile</title>
+    <style>
+        :root {
+            --primary-navy: #0e1e38;
+            --royal-gold: #d4af37;
+            --bg-light: #f4f6f9;
+            --white: #ffffff;
+            --text-dark: #1f2937;
+            --text-muted: #6b7280;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-navy);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 5px solid var(--royal-gold);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            color: var(--royal-gold);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h2 {
+            color: var(--primary-navy);
+            border-bottom: 2px solid var(--royal-gold);
+            padding-bottom: 0.4rem;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .grid-facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .fact-item {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--royal-gold);
+        }
+
+        .fact-item strong {
+            display: block;
+            color: var(--primary-navy);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .fact-item span {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        ul {
+            padding-left: 1.2rem;
+            margin-bottom: 0;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--primary-navy);
+            color: var(--white);
+            font-size: 0.85rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Real Madrid C.F.</h1>
+        <p>¡Hala Madrid! y nada más</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Overview -->
+        <div class="card">
+            <h2>Club Overview</h2>
+            <p>Real Madrid Club de Fútbol is a world-renowned Spanish professional football club based in Madrid. Founded in 1902, the team traditionally wears an iconic all-white home kit, earning them the famous nickname <em>Los Blancos</em> (The Whites). Recognized by FIFA as the Greatest Club of the 20th Century, Real Madrid remains one of the most successful sports franchises globally.</p>
+        </div>
+
+        <!-- Quick Facts -->
+        <div class="card">
+            <h2>At a Glance</h2>
+            <div class="grid-facts">
+                <div class="fact-item">
+                    <strong>Founded</strong>
+                    <span>March 6, 1902</span>
+                </div>
+                <div class="fact-item">
+                    <strong>Stadium</strong>
+                    <span>Santiago Bernabéu</span>
+                </div>
+                <div class="fact-item">
+                    <strong>Stadium Capacity</strong>
+                    <span>85,000+</span>
+                </div>
+                <div class="fact-item">
+                    <strong>Nickname</strong>
+                    <span>Los Blancos</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Major Honors -->
+        <div class="card">
+            <h2>Major Trophy Cabinet</h2>
+            <ul>
+                <li><strong>UEFA Champions League / European Cup:</strong> 15 Titles</li>
+                <li><strong>La Liga:</strong> 36 Titles</li>
+                <li><strong>Copa del Rey:</strong> 20 Titles</li>
+                <li><strong>FIFA Club World Cup:</strong> 5 Titles</li>
+                <li><strong>UEFA Super Cup:</strong> 6 Titles</li>
+            </ul>
+        </div>
+
+        <!-- Notable Squad Players -->
+        <div class="card">
+            <h2>Key Squad Members</h2>
+            <ul>
+                <li><strong>Kylian Mbappé</strong> – Forward</li>
+                <li><strong>Vinícius Júnior</strong> – Forward</li>
+                <li><strong>Jude Bellingham</strong> – Midfielder</li>
+                <li><strong>Federico Valverde</strong> – Midfielder</li>
+                <li><strong>Thibaut Courtois</strong> – Goalkeeper</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Real Madrid C.F. Fan Profile Webpage</p>
+    </footer>
+
+</body>
+</html>
